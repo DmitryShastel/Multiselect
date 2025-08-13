@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Multiselect/static/css/main.536c0684.css",
+    "main.js": "/Multiselect/static/js/main.22e02894.js",
+    "static/js/453.99e03896.chunk.js": "/Multiselect/static/js/453.99e03896.chunk.js",
+    "index.html": "/Multiselect/index.html",
+    "main.536c0684.css.map": "/Multiselect/static/css/main.536c0684.css.map",
+    "main.22e02894.js.map": "/Multiselect/static/js/main.22e02894.js.map",
+    "453.99e03896.chunk.js.map": "/Multiselect/static/js/453.99e03896.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.536c0684.css",
+    "static/js/main.22e02894.js"
+  ]
+}
